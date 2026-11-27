@@ -9,7 +9,8 @@ Plain HTML and CSS: no build step, nothing to install.
 |---|---|
 | index.html | / |
 | events.html | /events |
-| news.html | /news |
+| shows.html | /shows (every show since 2010, with PDF and CSV downloads in `files/`) |
+| news.html | /news (one page per post in `news/`, cover art in `images/news/`) |
 | videos.html | /videos |
 | press-kit.html | /press-kit |
 | work-samples.html | /work-samples |
@@ -30,7 +31,14 @@ The site runs as a Cloudflare Worker serving these files, connected to this repo
 `wrangler.jsonc` holds its settings, and `.assetsignore` keeps files like this README off the site.
 Every push to `main` rebuilds it.
 
-`_redirects` sends the old Bandzoogle addresses (/home, /press-kit-epk) to the new pages.
+`_redirects` sends the old Bandzoogle addresses (/home, /press-kit-epk and the old /news/blog/... post links) to the new pages.
+
+## Shows list
+
+`shows.html`, `files/bowl-of-dust-shows.csv` and `files/bowl-of-dust-shows.pdf` were made from the
+"Bowl of Dust performances" spreadsheet on Nov 27, 2026. Names of private hosts, a wedding couple and
+a benefit were left off the public copies. To add a new show, add it to the spreadsheet and ask Claude
+to rebuild them, or copy a line in `shows.html` by hand.
 
 ## Still to fill in
 
