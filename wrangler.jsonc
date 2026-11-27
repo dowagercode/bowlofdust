@@ -1,0 +1,10 @@
+// Cloudflare settings for the site. The whole repo is served as plain files.
+{
+  "name": "bowlofdust",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./",
+    // Show 404.html for any address that doesn't exist
+    "not_found_handling": "404-page"
+  }
+}

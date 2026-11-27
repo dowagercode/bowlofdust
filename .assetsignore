@@ -1,0 +1,6 @@
+# Files in the repo that should not be served on the website
+.git
+README.md
+wrangler.jsonc
+files/README.txt
+images/README.txt

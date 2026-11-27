@@ -24,12 +24,11 @@ Each page has a note at the top of its main section saying how to add a show,
 a news post or a video: copy one block, change the words, save, push.
 Every push to the `main` branch goes live on its own after a minute or so.
 
-## Hosting on Cloudflare Pages
+## Hosting on Cloudflare
 
-1. In Cloudflare: Workers & Pages > Create application > Pages > Connect to Git.
-2. Pick this repository.
-3. Framework preset: None. Build command: leave blank. Build output directory: `/`
-4. Save and Deploy. The site appears at `<project-name>.pages.dev`.
+The site runs as a Cloudflare Worker serving these files, connected to this repo.
+`wrangler.jsonc` holds its settings, and `.assetsignore` keeps files like this README off the site.
+Every push to `main` rebuilds it.
 
 `_redirects` sends the old Bandzoogle addresses (/home, /press-kit-epk) to the new pages.
 
