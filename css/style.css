@@ -1,0 +1,53 @@
+/* Bowl of Dust & Co. pixel-art styles. Colours live in the --variables at the top. */
+.dlpx { --bg:#1b1035; --bg2:#2b1a55; --ink:#fff6e0; --pink:#ff6fb5; --teal:#3ddbd9; --sun:#ffd23f; --orange:#ff8c42; --leaf:#7bd389;
+  background:var(--bg); color:var(--ink); font-family:'VT323', 'Courier New', monospace; font-size:22px; line-height:1.25;
+  padding:32px 16px 40px; max-width:900px; margin:0 auto; box-sizing:border-box; image-rendering:pixelated;
+  background-image: radial-gradient(var(--bg2) 1px, transparent 1px); background-size: 8px 8px; }
+.dlpx *, .dlpx *::before, .dlpx *::after { box-sizing:border-box; }
+.dlpx-hero { text-align:center; margin-bottom:28px; }
+.dlpx-hero .dlpx-sprite { display:block; margin:0 auto 14px; }
+.dlpx h1, .dlpx h2, .dlpx h3 { font-family:'Press Start 2P', 'Courier New', monospace; font-weight:normal; letter-spacing:0; margin:0; }
+.dlpx h1 { font-size:clamp(16px, 4vw, 28px); color:var(--sun); text-shadow:4px 4px 0 var(--pink); line-height:1.5; }
+.dlpx-sub { font-family:'Press Start 2P', 'Courier New', monospace; font-size:clamp(9px, 2vw, 12px); color:var(--teal); margin:14px 0 0; line-height:1.8; }
+.dlpx-row { display:flex; justify-content:center; gap:14px; margin-top:16px; }
+.dlpx-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:24px; }
+.dlpx-card { background:var(--bg2); padding:18px; position:relative;
+  box-shadow: 0 -4px 0 0 var(--ink), 0 4px 0 0 var(--ink), -4px 0 0 0 var(--ink), 4px 0 0 0 var(--ink), 8px 8px 0 0 var(--pink); margin:4px; }
+.dlpx-card-head { display:flex; align-items:center; gap:10px; margin-bottom:10px; }
+.dlpx-num { font-family:'Press Start 2P', monospace; font-size:12px; background:var(--sun); color:var(--bg); padding:6px 6px 4px; }
+.dlpx-icon { display:flex; }
+.dlpx-title { font-size:12px; line-height:1.7; color:var(--ink); }
+.dlpx-tags { margin:0 0 8px; }
+.dlpx-tag { display:inline-block; font-family:'Press Start 2P', monospace; font-size:9px; color:var(--bg); background:var(--teal); padding:5px 6px 4px; margin:0 6px 6px 0; }
+.dlpx-tag-year { background:var(--leaf); }
+.dlpx-text { margin:0 0 12px; }
+.dlpx-screen { position:relative; width:100%; aspect-ratio:16/9; background:#000; margin:0 0 14px;
+  box-shadow: 0 0 0 4px var(--bg), 0 0 0 8px var(--teal); }
+.dlpx-screen iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.dlpx-btn { display:inline-block; font-family:'Press Start 2P', monospace; font-size:10px; line-height:1.6; text-decoration:none;
+  color:var(--bg) !important; background:var(--sun); padding:10px 12px 8px; box-shadow:4px 4px 0 0 var(--orange); }
+.dlpx-btn:hover, .dlpx-btn:focus { background:var(--pink); box-shadow:4px 4px 0 0 var(--teal); outline:none; }
+.dlpx-btn:active { transform:translate(4px,4px); box-shadow:none; }
+.dlpx-foot { text-align:center; margin-top:30px; font-family:'Press Start 2P', monospace; font-size:9px; color:var(--teal); line-height:1.8; }
+@media (max-width:480px) { .dlpx { font-size:20px; padding:24px 10px 32px; } .dlpx-grid { grid-template-columns:1fr; } }
+
+html, body { margin:0; background:#1b1035; }
+.dlpx { max-width:960px; }
+.dlpx a { color:var(--teal); }
+.dlpx-skip { position:absolute; left:-9999px; }
+.dlpx-skip:focus { left:8px; top:8px; background:var(--sun); color:var(--bg); padding:8px; z-index:9; }
+.dlpx-nav { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:0 0 28px; padding:0; list-style:none; }
+.dlpx-nav a { display:inline-block; font-family:'Press Start 2P', monospace; font-size:9px; line-height:1.6; text-decoration:none;
+  color:var(--ink); background:var(--bg2); padding:9px 10px 7px; box-shadow:0 0 0 3px var(--ink); }
+.dlpx-nav a:hover, .dlpx-nav a:focus { background:var(--pink); color:var(--bg); outline:none; }
+.dlpx-nav a[aria-current="page"] { background:var(--sun); color:var(--bg); }
+.dlpx-btns { display:flex; flex-wrap:wrap; gap:12px; }
+.dlpx-list { list-style:none; margin:0 0 12px; padding:0; }
+.dlpx-list li { padding:4px 0; border-bottom:2px dashed var(--bg); }
+.dlpx-list .dlpx-len { color:var(--teal); float:right; }
+.dlpx-date { font-family:'Press Start 2P', monospace; font-size:10px; color:var(--sun); margin:0 0 8px; line-height:1.7; }
+.dlpx-wide { grid-column:1 / -1; }
+.dlpx-quote { font-size:26px; color:var(--sun); margin:0 0 8px; }
+.dlpx-socials { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:24px 0 0; }
+.dlpx-socials a { font-family:'Press Start 2P', monospace; font-size:9px; color:var(--teal); text-decoration:none; }
+.dlpx-socials a:hover, .dlpx-socials a:focus { color:var(--pink); }
